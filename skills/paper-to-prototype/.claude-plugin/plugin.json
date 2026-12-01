@@ -1,0 +1,9 @@
+{
+  "name": "paper-to-prototype",
+  "version": "1.0.0",
+  "description": "Turn an ML research paper into a runnable Jupyter notebook that implements its method on a toy dataset and reproduces its key figure.",
+  "author": { "name": "sa1dasari" },
+  "license": "MIT",
+  "repository": "https://github.com/sa1dasari/paper-to-prototype",
+  "keywords": ["machine-learning", "research-papers", "jupyter", "reproducibility", "learning"]
+}

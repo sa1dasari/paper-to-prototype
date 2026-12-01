@@ -23,6 +23,15 @@ The skill is the folder [`skills/paper-to-prototype/`](skills/paper-to-prototype
 
 **Install**
 
+As a Claude Code plugin (gets updates). The same marketplace also offers [sysdesign](https://github.com/sa1dasari/sysdesign):
+
+```text
+/plugin marketplace add sa1dasari/paper-to-prototype
+/plugin install paper-to-prototype@paper-to-prototype-marketplace
+```
+
+Other ways:
+
 ```bash
 # Any agent supported by the skills CLI
 npx skills add sa1dasari/paper-to-prototype --skill paper-to-prototype

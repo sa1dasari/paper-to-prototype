@@ -1,0 +1,17 @@
+{
+  "name": "paper-to-prototype-marketplace",
+  "owner": { "name": "sa1dasari" },
+  "description": "sa1dasari's Claude Code plugins: paper-to-prototype and sysdesign.",
+  "plugins": [
+    {
+      "name": "paper-to-prototype",
+      "source": "./skills/paper-to-prototype",
+      "description": "Turn an ML paper into a runnable notebook that reproduces its key figure."
+    },
+    {
+      "name": "sysdesign",
+      "source": { "source": "git-subdir", "url": "https://github.com/sa1dasari/sysdesign.git", "path": "plugin" },
+      "description": "Explain any system design topic as an interactive page you can poke."
+    }
+  ]
+}
